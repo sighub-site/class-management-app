@@ -1,17 +1,12 @@
-const CACHE_NAME = 'teacher-class-app-v2';
+const CACHE_NAME = 'teacher-class-app-v4';
 const ASSETS = [
   './',
   './index.html',
-  './css/style.css',
-  './js/theme.js',
   './js/db.js',
   './js/app.js',
   './manifest.json',
-  './img/class_d.webp',
-  './img/class_s.webp',
-  './img/class_n.webp',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
+  './app-icon-192.png',
+  './app-icon-512.png',
 ];
 
 self.addEventListener('install', (event) => {
